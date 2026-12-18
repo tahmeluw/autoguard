@@ -5,8 +5,7 @@ import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 // ==========================================
 const SUPABASE_URL = 'https://tcfaaoafipwohhbenlxl.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_IOpBpTA2S42DgQL-tdexUg_m3V4DQKB';
-
-const supabase = createClient(https://tcfaaoafipwohhbenlxl.supabase.co, sb_secret_Qp5OFcyzG6DyoMMrt_w3Jw_gRqQTjU5 );
+const supabase = createClient(https://tcfaaoafipwohhbenlxl.supabase.co, sb_publishable_IOpBpTA2S42DgQL-tdexUg_m3V4DQKB );
 
 // ==========================================
 // 2. STATE MANAGEMENT
